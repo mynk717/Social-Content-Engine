@@ -1,0 +1,29 @@
+app:
+  name: "Social Content Engine"
+  version: "1.0.0"
+  debug: true
+
+platforms:
+  twitter:
+    max_chars: 280
+    image_formats: ["jpg", "png", "gif", "webp"]
+    max_images: 4
+  
+  linkedin:
+    max_chars: 3000
+    image_formats: ["jpg", "png"]
+    max_images: 1
+  
+  instagram:
+    max_chars: 2200
+    image_formats: ["jpg", "png"]
+    max_images: 10
+  
+  youtube:
+    banner_size: "2560x1440"
+    formats: ["jpg", "png"]
+
+content:
+  generation_batch_size: 5
+  daily_content_limit: 20
+  content_types: ["text", "image", "banner"]
