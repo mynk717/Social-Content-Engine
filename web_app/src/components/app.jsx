@@ -58,6 +58,7 @@ const MyApp = () => {
         androidOverlaysWebView: false,
       },
   };
+
   const alertLoginData = () => {
     f7.dialog.alert('Username: ' + username + '<br>Password: ' + password, () => {
       f7.loginScreen.close();
@@ -85,6 +86,7 @@ const MyApp = () => {
           </View>
         </Panel>
 
+<Link href="/thumbnail-generator/">YouTube Thumbnail Generator</Link>
 
         {/* Right panel with reveal effect*/}
         <Panel right reveal dark>
@@ -127,6 +129,7 @@ const MyApp = () => {
                 placeholder="Your username"
                 value={username}
                 onInput={(e) => setUsername(e.target.value)}
+                 autocomplete="username"
               ></ListInput>
               <ListInput
                 type="password"
@@ -134,6 +137,7 @@ const MyApp = () => {
                 placeholder="Your password"
                 value={password}
                 onInput={(e) => setPassword(e.target.value)}
+                autocomplete="current-password"
               ></ListInput>
             </List>
             <List>

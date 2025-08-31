@@ -1,1 +1,13 @@
 /* Your app custom styles here */
+/* Add to your main CSS file */
+.hidden {
+  display: none;
+}
+
+.thumbnail-card {
+  transition: transform 0.2s;
+}
+
+.thumbnail-card:hover {
+  transform: scale(1.02);
+}
